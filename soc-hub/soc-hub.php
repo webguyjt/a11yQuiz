@@ -3,7 +3,7 @@
  * Plugin Name: SOC Hub
  * Plugin URI:  https://shiftoutstrategy.com
  * Description: The Shift Out Consulting plugin hub. Lists every SOC plugin in one place and provides the shared accessible question library (question pool, quizzes, content pages, categories) the plugins build on. a11yTrivia and a11yQuiz include it, so you only install this on its own for development.
- * Version:     1.0.0
+ * Version:     1.1.0
  * Author:      Shift Out Consulting
  * Text Domain: soc-hub
  * License:     GPL v2 or later

@@ -16,11 +16,13 @@ class SOC_Hub_Admin {
             'name'        => 'a11yQuiz',
             'description' => 'Self-paced quizzes and tests with saved progress, pass marks, attempts and results.',
             'admin_page'  => 'a11yquiz-quizzes',
+            'url'         => 'https://github.com/webguyjt/a11yQuiz/releases',
         ),
         'a11ytrivia' => array(
             'name'        => 'a11yTrivia',
             'description' => 'Accessible, real-time trivia hosted live, with a host dashboard, presenter view and audience screen.',
             'admin_page'  => 'a11ytrivia-dashboard',
+            'url'         => 'https://github.com/webguyjt/a11yTrivia/releases',
         ),
     );
 
@@ -54,7 +56,7 @@ class SOC_Hub_Admin {
                         <th scope="col">What it does</th>
                         <th scope="col">Status</th>
                         <th scope="col">Version</th>
-                        <th scope="col">Open</th>
+                        <th scope="col">Action</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -71,7 +73,7 @@ class SOC_Hub_Admin {
                             <?php if ( $on ) : ?>
                                 <a class="button" href="<?php echo esc_url( admin_url( 'admin.php?page=' . $p['admin_page'] ) ); ?>">Open<span class="screen-reader-text"> <?php echo esc_html( $p['name'] ); ?></span></a>
                             <?php else : ?>
-                                <span class="soc-hub__none">Not available</span>
+                                <a class="button" href="<?php echo esc_url( $p['url'] ); ?>">Get <?php echo esc_html( $p['name'] ); ?><span class="screen-reader-text"> (opens its download page on GitHub)</span></a>
                             <?php endif; ?>
                         </td>
                     </tr>
