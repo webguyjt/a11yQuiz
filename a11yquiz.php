@@ -3,7 +3,7 @@
  * Plugin Name: a11yQuiz
  * Plugin URI:  https://shiftoutstrategy.com
  * Description: Accessible self-paced quizzes and tests with saved progress, pass marks and results. Includes SOC Hub for the shared question library.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Shift Out Consulting
  * Text Domain: a11yquiz
  * License:     GPL v2 or later
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'A11YQUIZ_VERSION', '1.0.0' );
+define( 'A11YQUIZ_VERSION', '1.0.1' );
 define( 'A11YQUIZ_DIR',     plugin_dir_path( __FILE__ ) );
 define( 'A11YQUIZ_URL',     plugin_dir_url( __FILE__ ) );
 
