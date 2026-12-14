@@ -9,4 +9,4 @@ Accessible, self-paced quizzes and tests for WordPress, by Shift Out Consulting 
 
 Add a quiz to a page with `[a11yquiz id="12"]`.
 
-The `soc-hub/` folder is a bundled copy of SOC Hub (repo: soc-core). Change it there, not here.
+The `soc-hub/` folder is a bundled copy of SOC Hub (repo: soc-hub). Change it there, not here.
