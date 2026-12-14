@@ -18,6 +18,7 @@ class SOC_Hub {
     public static function init() {
         spl_autoload_register( array( __CLASS__, 'autoload' ) );
         SOC_Hub_Admin::init();
+        SOC_Hub_Updates::init();
     }
 
     /**

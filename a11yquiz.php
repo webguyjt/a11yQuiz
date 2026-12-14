@@ -41,7 +41,7 @@ add_action( 'plugins_loaded', function () {
         return;
     }
 
-    SOC_Hub::register_product( 'a11yquiz', array( 'name' => 'a11yQuiz', 'version' => A11YQUIZ_VERSION ) );
+    SOC_Hub::register_product( 'a11yquiz', array( 'name' => 'a11yQuiz', 'version' => A11YQUIZ_VERSION, 'file' => plugin_basename( __FILE__ ) ) );
     SOC_Hub::use_module( 'library' );
     A11yQuiz_Installer::maybe_install();
 

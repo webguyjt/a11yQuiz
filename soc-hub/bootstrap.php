@@ -45,4 +45,4 @@ if ( ! function_exists( 'soc_hub_register_copy' ) ) {
     }
 }
 
-soc_hub_register_copy( __DIR__, '1.1.0' );
+soc_hub_register_copy( __DIR__, '1.2.0' );
