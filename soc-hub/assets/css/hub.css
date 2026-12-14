@@ -1,0 +1,6 @@
+.soc-hub{max-width:960px}
+.soc-hub__lead{font-size:15px;color:#1d2327}
+.soc-hub__table{margin:16px 0 24px}
+.soc-hub__table td,.soc-hub__table th{vertical-align:middle}
+.soc-hub__none{color:#50575e}
+.soc-hub .button:focus-visible{outline:3px solid #2271b1;outline-offset:2px}

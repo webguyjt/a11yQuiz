@@ -1,0 +1,12 @@
+.a11yquiz-guide{max-width:900px}
+.a11yquiz-guide__lead{font-size:15px;color:#1d2327}
+.a11yquiz-guide__steps{margin:20px 0 0;padding:0;list-style:none;counter-reset:step}
+.a11yquiz-guide__step{counter-increment:step;position:relative;margin:0 0 14px;padding:14px 16px 14px 64px;background:#fff;border:1px solid #c3c4c7;border-radius:6px}
+.a11yquiz-guide__step::before{content:counter(step);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:#1d2327;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.a11yquiz-guide__step-title{margin:0 0 6px;font-size:16px}
+.a11yquiz-guide__step p{margin:0;font-size:14px;line-height:1.55;color:#1d2327}
+.a11yquiz-guide a{text-decoration:underline}
+.a11yquiz-guide__table{margin-bottom:24px}
+.a11yquiz-guide__table code{background:#f0f0f1;padding:2px 6px;border-radius:3px;color:#1d2327;word-break:break-all}
+.a11yquiz-guide .button:focus-visible,.a11yquiz-guide a:focus-visible{outline:3px solid #2271b1;outline-offset:2px}
+.a11yquiz-copy.is-copied{background:#00450c;border-color:#00450c;color:#fff}
