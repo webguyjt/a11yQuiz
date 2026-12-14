@@ -1,0 +1,44 @@
+name: Build release zip
+
+# When you publish a release on GitHub, this attaches a11yquiz.zip and a checksum file.
+# Name the tag after the plugin version, for example v1.0.0.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Check the tag matches the plugin version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          header=$(grep -m1 -E '^\s*\*\s*Version:' a11yquiz.php | sed -E 's/.*Version:\s*//; s/\s+$//')
+          tag="${TAG#v}"
+          echo "Plugin header says: $header. Release tag says: $tag."
+          if [ "$header" != "$tag" ]; then
+            echo "::error::The release tag ($TAG) does not match the Version in a11yquiz.php ($header). Fix one of them and publish the release again."
+            exit 1
+          fi
+
+      - name: Build the zip with a clean folder name
+        run: |
+          mkdir -p /tmp/build/a11yquiz
+          tar --exclude=./.git --exclude=./.github --exclude=./.gitignore --exclude=./.gitattributes -cf - . | tar -xf - -C /tmp/build/a11yquiz
+          (cd /tmp/build && zip -qr "$GITHUB_WORKSPACE/a11yquiz.zip" a11yquiz)
+          sha256sum a11yquiz.zip > a11yquiz.zip.sha256
+          unzip -l a11yquiz.zip | head -20
+
+      - name: Attach the files to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" a11yquiz.zip a11yquiz.zip.sha256 --clobber
